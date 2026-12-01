@@ -55,7 +55,7 @@ footer{background:#0C2142;color:#B9CBE6;font-size:.88rem;padding:26px 20px 90px}
 .gx{position:fixed;left:16px;bottom:18px;display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;background:linear-gradient(135deg,var(--s),var(--p));color:#fff;text-decoration:none;font-weight:600;font-size:.8rem;box-shadow:0 8px 20px -8px rgba(18,48,94,.6)}
 @media(max-width:620px){.gx{font-size:.72rem;padding:7px 12px;left:12px;bottom:14px}}
 </style>
-</head>
+<script>/* Sin menú contextual (clic derecho o botón secundario, diestros y zurdos) ni arrastre de imágenes */document.addEventListener('contextmenu',function(e){e.preventDefault()},{capture:true});document.addEventListener('dragstart',function(e){if(e.target&&e.target.tagName==='IMG')e.preventDefault()},{capture:true});</script><style>img{-webkit-user-drag:none;-webkit-touch-callout:none}</style></head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <header><div class="hd">
